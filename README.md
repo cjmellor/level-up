@@ -1667,8 +1667,12 @@ composer test
 
 # Changelog
 
-Please see [CHANGELOG](notion://www.notion.so/CHANGELOG.md) for more information on what has changed recently.
+Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
 
 # License
 
-The MIT Licence (MIT). Please see [Licence File](notion://www.notion.so/LICENSE.md) for more information.
+The MIT Licence (MIT). Please see [Licence File](LICENSE.md) for more information.
+
+# Author
+
+Built and maintained by [Chris Mellor](https://mellor.pizza/?utm_source=github&utm_medium=readme&utm_campaign=level-up), a freelance Laravel and PHP developer.
